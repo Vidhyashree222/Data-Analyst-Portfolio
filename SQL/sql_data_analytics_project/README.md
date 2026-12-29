@@ -1,6 +1,6 @@
 Data Warehouse Analytics – SQL Data Analytics Project
 Project Overview
-This project explores and analyzes a data warehouse using Microsoft SQL Server and T-SQL. It uses the DataWarehouseAnalytics database and its Gold-layer tables to understand customers, products, sales, and business performance.
+This project explores and analyzes a data warehouse using Microsoft SQL Server. It uses the DataWarehouseAnalytics database and its Gold-layer tables to understand customers, products, sales, and business performance.
 
 The project progresses from database exploration and basic business metrics to advanced analytical SQL techniques and reusable reporting views.
 Objectives
@@ -180,6 +180,6 @@ Before treating the reports as final:
 - Check the final customer and product view definitions in SSMS and validate their output.
 Project Outcome
 The project demonstrates an end-to-end SQL analytics workflow: exploring a data warehouse, calculating business metrics, analyzing trends and performance, segmenting customers and products, and preparing reusable customer and product reporting views.
-Tools: Microsoft SQL Server, SQL Server Management Studio (SSMS), T-SQL
+Tools: Microsoft SQL Server, SQL Server Management Studio (SSMS)
 Database: DataWarehouseAnalytics
 Schema: gold
