@@ -1,0 +1,256 @@
+﻿Customer_ID,Customer_Name,Segment,City,State,Country
+CUST0001,Neha Shah,Corporate,Coimbatore,Tamil Nadu,India
+CUST0002,Amit Mehta,Consumer,Coimbatore,Tamil Nadu,India
+CUST0003,Priya Reddy,Consumer,Pune,Maharashtra,India
+CUST0004,Manish Verma,Home Office,Mysuru,Karnataka,India
+CUST0005,Sanjay Sharma,Consumer,Mysuru,Karnataka,India
+CUST0006,Swati Bhat,Consumer,Surat,Gujarat,India
+CUST0007,Ishita Shah,Consumer,Kolkata,West Bengal,India
+CUST0008,Amit Verma,Consumer,Kochi,Kerala,India
+CUST0009,Aditya Kapoor,Corporate,Mumbai,Maharashtra,India
+CUST0010,Rahul Naidu,Home Office,New Delhi,Delhi,India
+CUST0011,Pooja Rao,Consumer,Lucknow,Uttar Pradesh,India
+CUST0012,Neha Shah,Corporate,Mysuru,Karnataka,India
+CUST0013,Priya Shah,Consumer,Surat,Gujarat,India
+CUST0014,Ananya Naidu,Corporate,Bhubaneswar,Odisha,India
+CUST0015,Anika Joshi,Corporate,Mysuru,Karnataka,India
+CUST0016,Kavya Patel,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0017,Meera Pillai,Consumer,Pune,Maharashtra,India
+CUST0018,Riya Singh,Corporate,Lucknow,Uttar Pradesh,India
+CUST0019,Pooja Shah,Corporate,Jaipur,Rajasthan,India
+CUST0020,Rohan Shah,Consumer,Jaipur,Rajasthan,India
+CUST0021,Rohan Sharma,Consumer,Coimbatore,Tamil Nadu,India
+CUST0022,Amit Bhat,Corporate,Ahmedabad,Gujarat,India
+CUST0023,Aarav Iyer,Home Office,Mumbai,Maharashtra,India
+CUST0024,Rahul Rao,Corporate,New Delhi,Delhi,India
+CUST0025,Aarav Pillai,Consumer,Mysuru,Karnataka,India
+CUST0026,Arjun Verma,Corporate,Hyderabad,Telangana,India
+CUST0027,Aarav Reddy,Consumer,Mumbai,Maharashtra,India
+CUST0028,Arjun Sharma,Corporate,Lucknow,Uttar Pradesh,India
+CUST0029,Rahul Rao,Corporate,Lucknow,Uttar Pradesh,India
+CUST0030,Nikhil Kapoor,Consumer,Kolkata,West Bengal,India
+CUST0031,Varun Malhotra,Corporate,Coimbatore,Tamil Nadu,India
+CUST0032,Aditya Kumar,Consumer,Pune,Maharashtra,India
+CUST0033,Ananya Das,Consumer,Ahmedabad,Gujarat,India
+CUST0034,Sneha Das,Consumer,Mysuru,Karnataka,India
+CUST0035,Kavya Verma,Consumer,Chennai,Tamil Nadu,India
+CUST0036,Riya Kumar,Home Office,Ahmedabad,Gujarat,India
+CUST0037,Swati Malhotra,Consumer,Bengaluru,Karnataka,India
+CUST0038,Rahul Gupta,Consumer,,,India
+CUST0039,Aditya Sharma,Consumer,New Delhi,Delhi,India
+CUST0040,Manish Shah,Consumer,Surat,Gujarat,India
+CUST0041,Neha Bhat,Consumer,New Delhi,Delhi,India
+CUST0042,Rahul Patel,Corporate,Surat,Gujarat,India
+CUST0043,Varun Bhat,Consumer,Hyderabad,Telangana,India
+CUST0044,Aditi Iyer,Consumer,Mysuru,Karnataka,India
+CUST0045,Amit Patel,Consumer,Bengaluru,Karnataka,India
+CUST0046,Riya Nair,Consumer,Chennai,Tamil Nadu,India
+CUST0047,Anika Iyer,Corporate,Bhubaneswar,Odisha,India
+CUST0048,Divya Mehta,Corporate,Chennai,Tamil Nadu,India
+CUST0049,Aarav Rao,Consumer,Indore,Madhya Pradesh,India
+CUST0050,Ishita Reddy,Corporate,Chennai,Tamil Nadu,India
+CUST0051,Amit Reddy,Corporate,Pune,Maharashtra,India
+CUST0052,Neha Rao,Corporate,Coimbatore,Tamil Nadu,India
+CUST0053,Pooja Singh,Consumer,Coimbatore,Tamil Nadu,India
+CUST0054,Riya Joshi,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0055,Ishita Malhotra,Consumer,Indore,Madhya Pradesh,India
+CUST0056,Aarav Pillai,Home Office,Mysuru,Karnataka,India
+CUST0057,Aditya Rao,Consumer,Hyderabad,Telangana,India
+CUST0058,Ishita Reddy,Home Office,Indore,Madhya Pradesh,India
+CUST0059,Manish Malhotra,Consumer,Bengaluru,Karnataka,India
+CUST0060,Ananya Gupta,Corporate,Delhi,Delhi,India
+CUST0061,Ishita Reddy,Home Office,Mumbai,Maharashtra,India
+CUST0062,Meera Naidu,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0063,Ishita Rao,Consumer,Mumbai,Maharashtra,India
+CUST0064,Aarav Mishra,Consumer,Pune,Maharashtra,India
+CUST0065,Rahul Reddy,Corporate,Delhi,Delhi,India
+CUST0066,Ishita Verma,Consumer,Bengaluru,Karnataka,India
+CUST0067,Anika Gupta,Consumer,Lucknow,Uttar Pradesh,India
+CUST0068,Aditi Sharma,Corporate,Delhi,Delhi,India
+CUST0069,Aditya Pillai,Consumer,Bengaluru,Karnataka,India
+CUST0070,Varun Bhat,Home Office,Mumbai,Maharashtra,India
+CUST0071,Sanjay Gupta,Consumer,Lucknow,Uttar Pradesh,India
+CUST0072,Aditya Bhat,Corporate,New Delhi,Delhi,India
+CUST0073,Aarav Malhotra,Consumer,Mumbai,Maharashtra,India
+CUST0074,Arjun Naidu,Corporate,Bengaluru,Karnataka,India
+CUST0075,Priya Mishra,Consumer,Mumbai,Maharashtra,India
+CUST0076,Divya Patel,Consumer,Kochi,Kerala,India
+CUST0077,Aditi Bhat,Corporate,Kolkata,West Bengal,India
+CUST0078,Vikram Pillai,Corporate,New Delhi,Delhi,India
+CUST0079,Riya Reddy,Consumer,Kolkata,West Bengal,India
+CUST0080,Rahul Nair,Corporate,Jaipur,Rajasthan,India
+CUST0081,Priya Mishra,Corporate,Bengaluru,Karnataka,India
+CUST0082,Amit Shah,Consumer,Surat,Gujarat,India
+CUST0083,Riya Kapoor,Consumer,Mysuru,Karnataka,India
+CUST0084,Neha Joshi,Corporate,Bhubaneswar,Odisha,India
+CUST0085,Aditya Sharma,Corporate,Ahmedabad,Gujarat,India
+CUST0086,Kavya Iyer,Consumer,Surat,Gujarat,India
+CUST0087,Nikhil Malhotra,Consumer,Chennai,Tamil Nadu,India
+CUST0088,Riya Singh,Corporate,Mumbai,Maharashtra,India
+CUST0089,Pooja Joshi,Consumer,Jaipur,Rajasthan,India
+CUST0090,Manish Kapoor,Consumer,Bhubaneswar,Odisha,India
+CUST0091,Sanjay Rao,Corporate,Hyderabad,Telangana,India
+CUST0092,Aarav Shah,Consumer,Bengaluru,Karnataka,India
+CUST0093,Swati Singh,Home Office,Indore,Madhya Pradesh,India
+CUST0094,Ishita Kumar,Corporate,Bengaluru,Karnataka,India
+CUST0095,Divya Reddy,Consumer,Hyderabad,Telangana,India
+CUST0096,Amit Iyer,Consumer,Indore,Madhya Pradesh,India
+CUST0097,Aditya Shah,Consumer,Lucknow,Uttar Pradesh,India
+CUST0098,Neha Iyer,Consumer,Lucknow,Uttar Pradesh,India
+CUST0099,Sanjay Kumar,Consumer,Indore,Madhya Pradesh,India
+CUST0100,Riya Joshi,Home Office,Hyderabad,Telangana,India
+CUST0101,Aditi Malhotra,Consumer,Pune,Maharashtra,India
+CUST0102,Manish Iyer,Corporate,Bengaluru,Karnataka,India
+CUST0103,Manish Pillai,Corporate,Indore,Madhya Pradesh,India
+CUST0104,Neha Verma,Consumer,Bhubaneswar,Odisha,India
+CUST0105,Aarav Kapoor,Corporate,Bengaluru,Karnataka,India
+CUST0106,Arjun Sharma,Home Office,Surat,Gujarat,India
+CUST0107,Vikram Verma,Consumer,Kolkata,West Bengal,India
+CUST0108,Meera Patel,Consumer,Surat,Gujarat,India
+CUST0109,Arjun Bhat,Corporate,Visakhapatnam,Andhra Pradesh,India
+CUST0110,Aditi Kapoor,Consumer,Kolkata,West Bengal,India
+CUST0111,Sanjay Naidu,Corporate,Pune,Maharashtra,India
+CUST0112,Swati Nair,Consumer,Pune,Maharashtra,India
+CUST0113,Manish Reddy,Home Office,New Delhi,Delhi,India
+CUST0114,Ananya Naidu,Consumer,Indore,Madhya Pradesh,India
+CUST0115,Kavya Bhat,Corporate,Hyderabad,Telangana,India
+CUST0116,Rohan Bhat,Consumer,Mumbai,Maharashtra,India
+CUST0117,Swati Das,Home Office,Indore,Madhya Pradesh,India
+CUST0118,Ananya Verma,Home Office,Bhubaneswar,Odisha,India
+CUST0119,Rohan Kumar,Home Office,Surat,Gujarat,India
+CUST0120,Ishita Iyer,Consumer,Kochi,Kerala,India
+CUST0121,Sanjay Pillai,Corporate,Pune,Maharashtra,India
+CUST0122,Sanjay Joshi,Home Office,Jaipur,Rajasthan,India
+CUST0123,Aditya Reddy,Home Office,Lucknow,Uttar Pradesh,India
+CUST0124,Vikram Naidu,Home Office,Ahmedabad,Gujarat,India
+CUST0125,Sneha Verma,Home Office,New Delhi,Delhi,India
+CUST0126,Rahul Mishra,Corporate,Chennai,Tamil Nadu,India
+CUST0127,Rohan Naidu,Home Office,Kolkata,West Bengal,India
+CUST0128,Aditya Iyer,Consumer,Mysuru,Karnataka,India
+CUST0129,Ishita Das,Consumer,Delhi,Delhi,India
+CUST0130,Rahul Das,Corporate,Bhubaneswar,Odisha,India
+CUST0131,Amit Verma,Corporate,Chennai,Tamil Nadu,India
+CUST0132,Amit Kumar,Consumer,Kolkata,West Bengal,India
+CUST0133,Nikhil Naidu,Consumer,Jaipur,Rajasthan,India
+CUST0134,Rohan Kumar,Corporate,Delhi,Delhi,India
+CUST0135,Swati Bhat,Consumer,Jaipur,Rajasthan,India
+CUST0136,Anika Gupta,Corporate,Bengaluru,Karnataka,India
+CUST0137,Nikhil Shah,Home Office,Jaipur,Rajasthan,India
+CUST0138,Aditya Nair,Corporate,Ahmedabad,Gujarat,India
+CUST0139,Kiran Rao,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0140,Aarav Reddy,Home Office,Kochi,Kerala,India
+CUST0141,Kavya Joshi,Home Office,Ahmedabad,Gujarat,India
+CUST0142,Anika Verma,Consumer,Delhi,Delhi,India
+CUST0143,Ananya Singh,Consumer,Delhi,Delhi,India
+CUST0144,Aditya Rao,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0145,Rohan Sharma,Consumer,Bhubaneswar,Odisha,India
+CUST0146,Ishita Das,Home Office,Jaipur,Rajasthan,India
+CUST0147,Pooja Kapoor,Corporate,Chennai,Tamil Nadu,India
+CUST0148,Swati Patel,Consumer,Kochi,Kerala,India
+CUST0149,Nikhil Iyer,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0150,Divya Sharma,Consumer,Bengaluru,Karnataka,India
+CUST0151,Varun Mehta,Corporate,,,India
+CUST0152,Nikhil Sharma,Consumer,Bhubaneswar,Odisha,India
+CUST0153,Aarav Pillai,Consumer,Mumbai,Maharashtra,India
+CUST0154,Aditya Iyer,Home Office,Bhubaneswar,Odisha,India
+CUST0155,Sanjay Iyer,Corporate,Hyderabad,Telangana,India
+CUST0156,Sanjay Mishra,Consumer,Bhubaneswar,Odisha,India
+CUST0157,Amit Das,Corporate,Bengaluru,Karnataka,India
+CUST0158,Varun Singh,Corporate,Bengaluru,Karnataka,India
+CUST0159,Rahul Patel,Consumer,Delhi,Delhi,India
+CUST0160,Pooja Verma,Corporate,Mumbai,Maharashtra,India
+CUST0161,Aditya Bhat,Consumer,Surat,Gujarat,India
+CUST0162,Riya Shah,Corporate,Kochi,Kerala,India
+CUST0163,Aditi Mehta,Consumer,Lucknow,Uttar Pradesh,India
+CUST0164,Aditi Gupta,Corporate,Chennai,Tamil Nadu,India
+CUST0165,Kiran Kapoor,Home Office,Visakhapatnam,Andhra Pradesh,India
+CUST0166,Aarav Shah,Consumer,Chennai,Tamil Nadu,India
+CUST0167,Amit Bhat,Home Office,Kolkata,West Bengal,India
+CUST0168,Sneha Bhat,Consumer,Pune,Maharashtra,India
+CUST0169,Aditi Gupta,Consumer,Hyderabad,Telangana,India
+CUST0170,Vikram Mehta,Consumer,Jaipur,Rajasthan,India
+CUST0171,Swati Pillai,Consumer,Kochi,Kerala,India
+CUST0172,Priya Nair,Consumer,Indore,Madhya Pradesh,India
+CUST0173,Arjun Naidu,Corporate,Mumbai,Maharashtra,India
+CUST0174,Pooja Joshi,Consumer,Hyderabad,Telangana,India
+CUST0175,Aarav Iyer,Consumer,Chennai,Tamil Nadu,India
+CUST0176,Aditi Bhat,Consumer,Lucknow,Uttar Pradesh,India
+CUST0177,Rohan Shah,Corporate,Jaipur,Rajasthan,India
+CUST0178,Manish Mehta,Home Office,Kochi,Kerala,India
+CUST0179,Ananya Sharma,Consumer,,,India
+CUST0180,Neha Shah,Consumer,Mumbai,Maharashtra,India
+CUST0181,Riya Mishra,Consumer,Lucknow,Uttar Pradesh,India
+CUST0182,Meera Kapoor,Corporate,Jaipur,Rajasthan,India
+CUST0183,Riya Mishra,Corporate,Kochi,Kerala,India
+CUST0184,Pooja Gupta,Consumer,Jaipur,Rajasthan,India
+CUST0185,Swati Iyer,Consumer,Kochi,Kerala,India
+CUST0186,Swati Bhat,Consumer,Coimbatore,Tamil Nadu,India
+CUST0187,Swati Bhat,Consumer,Surat,Gujarat,India
+CUST0188,Sneha Reddy,Corporate,,,India
+CUST0189,Kiran Nair,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0190,Kiran Singh,Corporate,Mysuru,Karnataka,India
+CUST0191,Amit Joshi,Consumer,Surat,Gujarat,India
+CUST0192,Neha Patel,Consumer,Chennai,Tamil Nadu,India
+CUST0193,Anika Iyer,Home Office,Jaipur,Rajasthan,India
+CUST0194,Anika Pillai,Consumer,Chennai,Tamil Nadu,India
+CUST0195,Manish Rao,Consumer,Ahmedabad,Gujarat,India
+CUST0196,Aditya Nair,Home Office,Delhi,Delhi,India
+CUST0197,Aditi Malhotra,Home Office,Chennai,Tamil Nadu,India
+CUST0198,Kiran Gupta,Home Office,Pune,Maharashtra,India
+CUST0199,Amit Patel,Corporate,Chennai,Tamil Nadu,India
+CUST0200,Amit Das,Corporate,Delhi,Delhi,India
+CUST0201,Divya Nair,Consumer,,,India
+CUST0202,Neha Bhat,Consumer,,,India
+CUST0203,Meera Gupta,Corporate,Bengaluru,Karnataka,India
+CUST0204,Ananya Das,Consumer,Ahmedabad,Gujarat,India
+CUST0205,Anika Naidu,Consumer,Bengaluru,Karnataka,India
+CUST0206,Riya Joshi,Home Office,Hyderabad,Telangana,India
+CUST0207,Priya Patel,Consumer,Jaipur,Rajasthan,India
+CUST0208,Rohan Bhat,Consumer,Hyderabad,Telangana,India
+CUST0209,Manish Gupta,Consumer,Kochi,Kerala,India
+CUST0210,Aditya Verma,Consumer,,,India
+CUST0211,Rohan Patel,Consumer,Ahmedabad,Gujarat,India
+CUST0212,Aarav Singh,Corporate,Mumbai,Maharashtra,India
+CUST0213,Vikram Rao,Corporate,Delhi,Delhi,India
+CUST0214,Sanjay Iyer,Corporate,Mumbai,Maharashtra,India
+CUST0215,Ananya Das,Corporate,Lucknow,Uttar Pradesh,India
+CUST0216,Priya Singh,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0217,Amit Gupta,Consumer,Lucknow,Uttar Pradesh,India
+CUST0218,Aarav Bhat,Home Office,Kochi,Kerala,India
+CUST0219,Meera Singh,Consumer,Mysuru,Karnataka,India
+CUST0220,Amit Gupta,Home Office,Coimbatore,Tamil Nadu,India
+CUST0221,Amit Singh,Corporate,Coimbatore,Tamil Nadu,India
+CUST0222,Kiran Sharma,Consumer,,,India
+CUST0223,Ananya Gupta,Corporate,Coimbatore,Tamil Nadu,India
+CUST0224,Riya Sharma,Consumer,Hyderabad,Telangana,India
+CUST0225,Sneha Iyer,Home Office,Mysuru,Karnataka,India
+CUST0226,Divya Gupta,Consumer,Bengaluru,Karnataka,India
+CUST0227,Ananya Das,Consumer,Kochi,Kerala,India
+CUST0228,Priya Iyer,Consumer,Kochi,Kerala,India
+CUST0229,Kavya Das,Corporate,Pune,Maharashtra,India
+CUST0230,Ananya Mehta,Corporate,Pune,Maharashtra,India
+CUST0231,Sneha Singh,Corporate,Ahmedabad,Gujarat,India
+CUST0232,Riya Shah,Consumer,Delhi,Delhi,India
+CUST0233,Kavya Das,Consumer,Ahmedabad,Gujarat,India
+CUST0234,Swati Sharma,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0235,Kavya Verma,Corporate,Ahmedabad,Gujarat,India
+CUST0236,Aditya Iyer,Corporate,Pune,Maharashtra,India
+CUST0237,Varun Rao,Consumer,Kolkata,West Bengal,India
+CUST0238,Priya Rao,Home Office,Lucknow,Uttar Pradesh,India
+CUST0239,Meera Iyer,Home Office,Bengaluru,Karnataka,India
+CUST0240,Ananya Sharma,Home Office,Lucknow,Uttar Pradesh,India
+CUST0241,Kiran Shah,Consumer,Delhi,Delhi,India
+CUST0242,Sneha Malhotra,Corporate,New Delhi,Delhi,India
+CUST0243,Arjun Malhotra,Consumer,New Delhi,Delhi,India
+CUST0244,Anika Patel,Consumer,Ahmedabad,Gujarat,India
+CUST0245,Varun Mehta,Consumer,Mysuru,Karnataka,India
+CUST0246,Neha Gupta,Consumer,Coimbatore,Tamil Nadu,India
+CUST0247,Varun Mehta,Corporate,Bengaluru,Karnataka,India
+CUST0248,Sanjay Bhat,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0249,Varun Malhotra,Consumer,New Delhi,Delhi,India
+CUST0250,Varun Kumar,Corporate,Delhi,Delhi,India
+CUST0149,Nikhil Iyer,Consumer,Visakhapatnam,Andhra Pradesh,India
+CUST0220,Amit Gupta,Home Office,Coimbatore,Tamil Nadu,India
+CUST0095,Divya Reddy,Consumer,Hyderabad,Telangana,India
+CUST0085,Aditya Sharma,Corporate,Ahmedabad,Gujarat,India
+CUST0004,Manish Verma,Home Office,Mysuru,Karnataka,India
